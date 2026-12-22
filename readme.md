@@ -214,6 +214,7 @@
 - [BraveGPT](https://github.com/kudoai/bravegpt) - Brave Search bot.
 - [GoogleGPT](https://www.googlegpt.io) - Google Search bot.
 - [OpenClaw](https://github.com/openclaw/openclaw) - Self-hosted multi-channel bot bridging Claude to WhatsApp, Telegram, Discord, Slack, and more.
+- [Rakazo](https://github.com/elie222/rakazo) - Self-hosted AI bots for Slack, Telegram and Teams that can use your ChatGPT plan or any other model.
 
 ## Integrations
 
